@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6f9;
+    color: #333;
+}
+
+.main-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.image-section {
+    flex: 1;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("/images/images.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 4rem;
+    color: white;
+}
+
+.image-content {
+    max-width: 500px;
+}
+
+.image-content h1 {
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.image-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.form-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 3rem;
+    background-color: #ffffff;
+}
+
+.tab-content {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+
+.form-heading {
+    margin-bottom: 2rem;
+}
+
+.form-heading h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #173b45;
+    margin-bottom: 0.5rem;
+}
+
+.form-heading p {
+    color: #777;
+}
+
+.nav-pills {
+    max-width: 450px;
+    width: 100%;
+    margin: 0 auto 2rem;
+    background-color: #edf3f4;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.nav-pills .nav-link {
+    color: #087e8b;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.7rem;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #087e8b;
+    color: white;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    padding: 0.8rem;
+    border: 1px solid #d5dce0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.form-control:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 0 0.2rem rgba(8, 126, 139, 0.15);
+}
+
+.auth-btn {
+    background-color: #087e8b;
+    color: white;
+    padding: 0.85rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.auth-btn:hover {
+    background-color: #05616b;
+    color: white;
+}
+
+.form-link,
+.forgot-link {
+    color: #087e8b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-link:hover,
+.forgot-link:hover {
+    color: #05616b;
+    text-decoration: underline;
+}
+
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+    .image-section {
+        flex: 0.8;
+        padding: 2rem;
+    }
+
+    .image-content h1 {
+        font-size: 2rem;
+    }
+
+    .form-container {
+        flex: 1.2;
+        padding: 2rem;
+    }
+
+    .form-heading h2 {
+        font-size: 1.7rem;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .main-container {
+        flex-direction: column;
+    }
+
+    .image-section {
+        min-height: 220px;
+        padding: 2rem;
+        flex: none;
+    }
+
+    .image-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .image-content p {
+        font-size: 0.95rem;
+    }
+
+    .form-container {
+        padding: 2rem 1rem;
+        flex: none;
+    }
+
+    .tab-content {
+        max-width: 100%;
+    }
+
+    .nav-pills {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-heading h2 {
+        font-size: 1.6rem;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .image-section {
+        min-height: 180px;
+        padding: 1.5rem;
+    }
+
+    .image-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .form-container {
+        padding: 1.5rem 1rem;
+    }
+
+    .form-control {
+        padding: 0.7rem;
+    }
+
+}
